@@ -72,16 +72,13 @@
   }
 
   function card(p) {
-    const i = PARKS.indexOf(p);
     const tags = (p.tags || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("");
-    const onMap = hasCoords(p)
-      ? `<button type="button" class="map to-map" data-park="${i}">地図で見る</button>` : "";
     return `
       <article class="park">
         <h3>${escapeHtml(p.name)}</h3>
         ${details(p)}
         <ul class="tags">${tags}</ul>
-        <span class="links">${onMap}${outLinks(p)}</span>
+        <span class="links">${outLinks(p)}</span>
       </article>`;
   }
 
@@ -141,7 +138,7 @@
     const target = state.area === "ALL" && mainland.length ? mainland : shown;
     fitPending = !map.getContainer().offsetWidth;
     if (fitPending) target.length = 0; // 大きさが分かってから合わせる
-    // animate: false … 続けて特定の公園へ寄るとき（地図で見る）に、遅れて終わるアニメーションで上書きされないように
+    // animate: false … 表示範囲を変えた直後に、遅れて終わるアニメーションで上書きされないように
     if (target.length === 1) map.setView([target[0].lat, target[0].lng], 14, { animate: false });
     else if (target.length) map.fitBounds(target.map((p) => [p.lat, p.lng]), { padding: [32, 32], maxZoom: 14, animate: false });
 
@@ -168,24 +165,6 @@
       if (map) map.invalidateSize();
     }
     render();
-  }
-
-  function showOnMap(i) {
-    // 選んだ公園が今の絞り込みで隠れていたら、絞り込みを解除する
-    if (!matches(PARKS[i])) {
-      $q.value = ""; state.q = "";
-      state.size = "ALL"; state.area = "ALL";
-      syncButtons();
-    }
-    setView("map");
-    const m = markers.get(i);
-    if (!m) return;
-    // 貼り付いた絞り込みバーの下に地図の上端がくるようにスクロールしてから開く
-    const bar = document.querySelector(".filters");
-    const barH = getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0;
-    window.scrollTo({ top: $mapView.getBoundingClientRect().top + window.scrollY - barH });
-    map.setView(m.getLatLng(), 15, { animate: false });
-    m.openPopup();
   }
 
   /* ───────── 一覧 ───────── */
@@ -253,8 +232,6 @@
   });
 
   $list.addEventListener("click", (e) => {
-    const toMap = e.target.closest(".to-map");
-    if (toMap) { showOnMap(Number(toMap.dataset.park)); return; }
     if (e.target.id !== "reset") return;
     $q.value = "";
     state.q = "";
