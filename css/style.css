@@ -88,7 +88,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   line-height: .9;
   color: var(--c);
   -webkit-text-stroke: max(2px, .014em) var(--c);
-  transition: color .25s ease;
+  transition: color 1.1s ease, opacity 1.1s ease, transform 1.6s cubic-bezier(.22, .8, .3, 1);
+  transform-origin: left bottom;
 }
 .size-M { --c: var(--pine); }
 .size-S { --c: var(--kawara); }
@@ -115,7 +116,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* 選んだ字は塗り、ほかは輪郭だけになる */
 .sizes.has-selection .size .kanji { color: transparent; }
 .sizes.has-selection .size[aria-pressed="true"] .kanji { color: var(--c); }
-.size:hover .kanji { color: var(--c); }
+/* カーソルを合わせると、字がゆっくり大きくなり、少し薄くなる */
+.size:hover .kanji,
+.size:focus-visible .kanji { color: var(--c); opacity: .6; }
+@media (prefers-reduced-motion: no-preference) {
+  .size:hover .kanji,
+  .size:focus-visible .kanji { transform: scale(1.4); }
+}
 
 .show-all {
   margin-top: 24px;
