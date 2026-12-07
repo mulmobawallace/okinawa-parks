@@ -61,6 +61,7 @@
     const notice = p.notice ? `<p class="notice"><b>お知らせ</b>${escapeHtml(p.notice)}</p>` : "";
     return `
       <span class="where">${escapeHtml(p.city)}（<b>${escapeHtml(p.area)}</b>）</span>
+      ${p.address ? `<p class="address">${escapeHtml(p.address)}</p>` : ""}
       ${notice}
       <p>${escapeHtml(p.description)}</p>`;
   }

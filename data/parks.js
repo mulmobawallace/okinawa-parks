@@ -13,6 +13,7 @@
  * 任意の項目（公式情報で確認できたときだけ入れる）:
  *   notice      … 工事・閉鎖・料金や時間の変更・リニューアルなど、いま知っておくべきお知らせ。
  *                  例: "2027年3月まで大型遊具が改修工事のため利用できません"。期限が過ぎたら消す。
+ *   address     … 所在地（例: "宜野湾市宜野湾1-14-24"）。一覧と地図のポップアップに表示される。
  *   officialUrl … 公園の公式ページ（自治体・指定管理者・国営公園の公式サイト）。https:// で始めること。
  *   checkedAt   … 公式情報で最後に確認した日 "YYYY-MM-DD"（画面には出ない）。
  *   lat, lng    … 地図のピンの位置（緯度・経度、小数5桁ほど）。公園の中心か正面入口あたり。
@@ -473,5 +474,177 @@ window.PARKS = [
     city: "中城村", area: "中部", size: "S",
     tags: ["公園"],
     description: "中城村伊舎堂にある公園"
+  },
+
+  // ───────── 宜野湾市の都市公園一覧（市の公式ページ掲載分。規模・面積は未確認のため小としています） ─────────
+  {
+    name: "いこいの市民パーク",
+    city: "宜野湾市", area: "中部", size: "M",
+    address: "宜野湾市宜野湾1-14-24",
+    lat: 26.26720, lng: 127.76311,
+    tags: ["スポーツ", "遊具", "スケートボード"],
+    description: "テニスコートやスケートボード場、コンビネーション遊具がある市民の公園"
+  },
+  {
+    name: "ながた児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市長田にある児童公園"
+  },
+  {
+    name: "ガジュマル公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市宇地泊にある公園"
+  },
+  {
+    name: "伊佐第二公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市伊佐にある公園"
+  },
+  {
+    name: "あすなろ児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市野嵩にある児童公園"
+  },
+  {
+    name: "森川公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市真志喜にある公園"
+  },
+  {
+    name: "いすのき児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市真志喜にある児童公園"
+  },
+  {
+    name: "シーサー児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市大山にある児童公園"
+  },
+  {
+    name: "ましき児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市真志喜にある児童公園"
+  },
+  {
+    name: "わかたけ児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市真志喜にある児童公園"
+  },
+  {
+    name: "あだん児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市大山にある児童公園"
+  },
+  {
+    name: "うえはら児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市上原にある児童公園"
+  },
+  {
+    name: "佐真下公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市真栄原にある公園"
+  },
+  {
+    name: "あかみち公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市赤道にある公園"
+  },
+  {
+    name: "ふてんま公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市普天間にある公園"
+  },
+  {
+    name: "まつぼっくり公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市愛知にある公園"
+  },
+  {
+    name: "のだけ公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市野嵩にある公園"
+  },
+  {
+    name: "おおぶき公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市真栄原にある公園"
+  },
+  {
+    name: "ぐんばる公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市真栄原にある公園"
+  },
+  {
+    name: "ちゅんなー公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市喜友名にある公園"
+  },
+  {
+    name: "しまし公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市志真志にある公園"
+  },
+  {
+    name: "比屋良川公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市嘉数にある公園"
+  },
+  {
+    name: "かたばる公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市宇地泊にある公園"
+  },
+  {
+    name: "青空公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市嘉数にある公園"
+  },
+  {
+    name: "上大謝名さくら公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["桜", "公園"],
+    description: "宜野湾市大謝名にある公園"
+  },
+  {
+    name: "ひゃーらばる公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市我如古にある公園"
+  },
+  {
+    name: "しちゃばる公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市宇地泊にある公園"
+  },
+  {
+    name: "てぃーちがー公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市真志喜にある公園"
   }
 ];
