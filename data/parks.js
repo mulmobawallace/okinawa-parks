@@ -315,5 +315,163 @@ window.PARKS = [
     lat: 24.79741, lng: 125.27686,
     tags: ["展望", "遊具"],
     description: "宮古島・平良の市街地を見渡せる高台の公園。"
+  },
+
+  // ───────── 宜野湾市・中城村の児童公園（住所・名称は市村の公開情報ベース。位置情報は未記入） ─────────
+  {
+    name: "あらしろ児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市新城（あらしろ）にある児童公園。"
+  },
+  {
+    name: "ながつき児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市新城にある児童公園。"
+  },
+  {
+    name: "伊佐児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市伊佐にある児童公園。"
+  },
+  {
+    name: "きさらぎ児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市野嵩にある児童公園。"
+  },
+  {
+    name: "まつのおか公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "宜野湾市野嵩にある公園。"
+  },
+  {
+    name: "ゆうひ児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市宇地泊にある児童公園。"
+  },
+  {
+    name: "がねこ児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市我如古にある児童公園。"
+  },
+  {
+    name: "まえはら児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市真栄原にある児童公園。"
+  },
+  {
+    name: "ひがし児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市野嵩にある児童公園。"
+  },
+  {
+    name: "ゆうな児童公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "宜野湾市にある児童公園。"
+  },
+  {
+    name: "北上原児童公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園", "遊具", "トイレ"],
+    description: "中城村北上原にある児童公園。滑り台などの遊具とトイレがある。"
+  },
+  {
+    name: "泊児童公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園", "遊具"],
+    description: "中城村泊にある児童公園。遊具・ベンチ・水飲み場があり、公民館が隣接。"
+  },
+  {
+    name: "添石児童公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "中城村添石にある児童公園。"
+  },
+  {
+    name: "津覇児童公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "中城村津覇にある児童公園。"
+  },
+  {
+    name: "北浜児童公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "中城村北浜にある児童公園。"
+  },
+  {
+    name: "さくら公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村登又にある公園。"
+  },
+  {
+    name: "児童公園1号",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "中城村久場にある児童公園。"
+  },
+  {
+    name: "児童公園2号",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "中城村久場にある児童公園。"
+  },
+  {
+    name: "和宇慶児童公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["児童公園"],
+    description: "中城村和宇慶にある児童公園。"
+  },
+  {
+    name: "石橋原公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村南上原にある公園。"
+  },
+  {
+    name: "ゆらてぃく公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村南上原にある公園。"
+  },
+  {
+    name: "ちゅらばる公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村南上原にある公園。"
+  },
+  {
+    name: "竹口原公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村にある公園。"
+  },
+  {
+    name: "山内原公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村にある公園。"
+  },
+  {
+    name: "南上原糸蒲公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村南上原にある公園。"
+  },
+  {
+    name: "伊舎堂のかりゆし公園",
+    city: "中城村", area: "中部", size: "S",
+    tags: ["公園"],
+    description: "中城村伊舎堂にある公園。"
   }
 ];
