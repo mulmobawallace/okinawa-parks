@@ -130,14 +130,36 @@ window.PARKS = [
     city: "石垣市", area: "八重山", size: "L",
     lat: 24.37847, lng: 124.16629,
     tags: ["展望", "自然", "遊具"],
-    description: "バンナ岳一帯に広がる県営の森林公園。展望台から石垣の街と海を一望できる。"
+    description: "バンナ岳一帯に広がる県営の森林公園。展望台から石垣の街と海を一望できる。",
+    officialUrl: "https://www.pref.okinawa.jp/machizukuri/park/1012790/1012791.html",
+    checkedAt: "2026-12-07"
   },
   {
     name: "末吉公園",
     city: "那覇市", area: "南部", size: "L",
     lat: 26.22930, lng: 127.71512,
     tags: ["自然", "散策"],
-    description: "那覇市内とは思えないほど緑が深い公園。遊歩道や沢沿いの散策が楽しめる。"
+    description: "那覇市内とは思えないほど緑が深い公園。遊歩道や沢沿いの散策が楽しめる。",
+    officialUrl: "https://www.city.naha.okinawa.jp/shisetsu/sports/1007498/1004874.html",
+    checkedAt: "2026-12-07"
+  },
+  {
+    name: "北谷公園",
+    city: "北谷町", area: "中部", size: "L",
+    lat: 26.31146, lng: 127.75758,
+    tags: ["スポーツ", "ビーチ"],
+    description: "美浜アメリカンビレッジ近くの運動公園。サンセットビーチにも近い。",
+    officialUrl: "https://www.chatan.jp/shisetsu/koen_yoka/chatankoen.html",
+    checkedAt: "2026-12-07"
+  },
+  {
+    name: "名護中央公園",
+    city: "名護市", area: "北部", size: "L",
+    lat: 26.58949, lng: 127.99658,
+    tags: ["桜", "史跡", "展望"],
+    description: "名護城跡がある高台の公園。1月下旬ごろの名護さくら祭りで知られる。",
+    officialUrl: "https://www.pref.okinawa.jp/machizukuri/park/1012804.html",
+    checkedAt: "2026-12-07"
   },
 
   // ───────── 中 ─────────
@@ -146,70 +168,67 @@ window.PARKS = [
     city: "宜野湾市", area: "中部", size: "M",
     lat: 26.28087, lng: 127.73555,
     tags: ["ビーチ", "BBQ", "スポーツ"],
-    description: "トロピカルビーチと野球場・体育館などがある海辺の公園。"
-  },
-  {
-    name: "北谷公園",
-    city: "北谷町", area: "中部", size: "M",
-    lat: 26.31146, lng: 127.75758,
-    tags: ["スポーツ", "ビーチ"],
-    description: "美浜アメリカンビレッジ近くの運動公園。サンセットビーチにも近い。"
+    description: "トロピカルビーチと野球場・体育館などがある海辺の公園。",
+    checkedAt: "2026-12-07"
   },
   {
     name: "安良波公園",
     city: "北谷町", area: "中部", size: "M",
     lat: 26.30559, lng: 127.75838,
     tags: ["ビーチ", "BBQ"],
-    description: "アラハビーチに隣接した海辺の公園。夕日の名所。"
+    description: "アラハビーチに隣接した海辺の公園。夕日の名所。",
+    checkedAt: "2026-12-07"
   },
   {
     name: "漫湖公園",
     city: "那覇市", area: "南部", size: "M",
     lat: 26.19802, lng: 127.68557,
     tags: ["散策", "スポーツ", "自然"],
-    description: "干潟・漫湖のほとりにある公園。ジョギングや散歩をする人が多い。"
+    description: "干潟・漫湖のほとりにある公園。ジョギングや散歩をする人が多い。",
+    checkedAt: "2026-12-07"
   },
   {
     name: "新都心公園",
     city: "那覇市", area: "南部", size: "M",
     lat: 26.22898, lng: 127.69607,
     tags: ["広場", "遊具"],
-    description: "那覇新都心の中心にある広々とした芝生の公園。イベント会場としても使われる。"
+    description: "那覇新都心の中心にある広々とした芝生の公園。イベント会場としても使われる。",
+    notice: "2026年4月、園内にカフェ（コナズ珈琲）と屋根付きの「大屋根ひろば」がオープンしました。",
+    checkedAt: "2026-12-07"
   },
   {
     name: "与儀公園",
     city: "那覇市", area: "南部", size: "M",
     lat: 26.20956, lng: 127.69297,
     tags: ["桜", "遊具"],
-    description: "那覇市民になじみ深い公園。冬にはカンヒザクラが咲き、展示されたSL（蒸気機関車）も見どころ。"
-  },
-  {
-    name: "名護中央公園",
-    city: "名護市", area: "北部", size: "L",
-    lat: 26.58949, lng: 127.99658,
-    tags: ["桜", "史跡", "展望"],
-    description: "名護城跡がある高台の公園。1月下旬ごろの名護さくら祭りで知られる。"
+    description: "那覇市民になじみ深い公園。冬にはカンヒザクラが咲き、展示されたSL（蒸気機関車）も見どころ。",
+    notice: "2026年12月現在、再整備の第1工区の工事が始まっており、園路の一部が通行止めになっています（第1工区は2027年度までの予定。公園は利用できます）。",
+    officialUrl: "https://www.city.naha.okinawa.jp/kurasitetuduki/matidukuri/1002572/1008460.html",
+    checkedAt: "2026-12-07"
   },
   {
     name: "残波岬公園",
     city: "読谷村", area: "中部", size: "M",
     lat: 26.43897, lng: 127.71924,
     tags: ["景勝地", "展望", "遊具"],
-    description: "断崖絶壁と白い灯台で有名な残波岬にある公園。"
+    description: "断崖絶壁と白い灯台で有名な残波岬にある公園。",
+    checkedAt: "2026-12-07"
   },
   {
     name: "吉の浦公園",
     city: "中城村", area: "中部", size: "M",
     lat: 26.25781, lng: 127.79357,
     tags: ["スポーツ", "遊具"],
-    description: "運動施設と遊具がある村の公園。"
+    description: "運動施設と遊具がある村の公園。",
+    checkedAt: "2026-12-07"
   },
   {
     name: "西崎運動公園",
     city: "糸満市", area: "南部", size: "M",
     lat: 26.14631, lng: 127.66268,
     tags: ["スポーツ"],
-    description: "陸上競技場や野球場がある糸満市の運動公園。"
+    description: "陸上競技場や野球場がある糸満市の運動公園。",
+    checkedAt: "2026-12-07"
   },
   {
     name: "八重瀬公園",
