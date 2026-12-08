@@ -427,6 +427,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ===== ご要望フォーム ===== */
 .request { --rq-accent: var(--ai); --rq-line: var(--limestone); --rq-bg: #fff; margin: 40px 0 24px; padding: 20px; background: var(--rq-bg); border: 1px solid var(--rq-line); border-radius: 14px; }
+.apply { margin: 40px 0 24px; padding: 20px 22px; border: 2px solid var(--ai); border-radius: 12px; background: #fff; }
+.apply h2 { margin: 0 0 8px; font-size: 1.15rem; color: var(--ai); }
+.apply p { margin: 0 0 14px; line-height: 1.7; }
+.apply-btn {
+  display: inline-block; padding: 10px 20px; border-radius: 999px;
+  background: var(--ai); color: #fff; font-weight: 700; text-decoration: none;
+}
+.apply-btn:hover { opacity: .85; }
+.apply-btn:focus-visible { outline: 3px solid var(--ai); outline-offset: 3px; }
 .request > h2:not(.sec-title) { margin: 0 0 8px; font-size: 1.15rem; color: var(--rq-accent); }
 .request p { margin: 0 0 12px; line-height: 1.7; }
 .request-box summary { display: inline-flex; align-items: center; gap: 6px; padding: 10px 20px; border-radius: 999px; background: var(--rq-accent); color: #fff; font-weight: 700; cursor: pointer; list-style: none; }
