@@ -646,5 +646,13 @@ window.PARKS = [
     city: "宜野湾市", area: "中部", size: "S",
     tags: ["公園"],
     description: "宜野湾市真志喜にある公園"
+  },
+  {
+    name: "志真志住宅公園",
+    city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市志真志1丁目2-10",
+    lat: 26.25848, lng: 127.76448,
+    tags: ["遊具", "砂場"],
+    description: "宜野湾市志真志にある公園。シーソーと砂場がある"
   }
 ];
