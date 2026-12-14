@@ -162,6 +162,14 @@ window.PARKS = [
     officialUrl: "https://www.pref.okinawa.jp/machizukuri/park/1012804.html",
     checkedAt: "2026-12-07"
   },
+  {
+    name: "黄金森公園",
+    city: "南風原町", area: "南部", size: "L",
+    lat: 26.18807, lng: 127.73235,
+    tags: ["スポーツ", "遊具", "史跡"],
+    description: "陸上競技場や遊具のある町の公園。敷地内に沖縄陸軍病院南風原壕群がある",
+    checkedAt: "2026-12-14"
+  },
 
   // ───────── 中 ─────────
   {
@@ -236,28 +244,26 @@ window.PARKS = [
     city: "八重瀬町", area: "南部", size: "M",
     lat: 26.13165, lng: 127.72067,
     tags: ["桜", "展望"],
-    description: "八重瀬岳の中腹にある公園。冬はカンヒザクラの名所"
-  },
-  {
-    name: "黄金森公園",
-    city: "南風原町", area: "南部", size: "M",
-    lat: 26.18807, lng: 127.73235,
-    tags: ["スポーツ", "遊具", "史跡"],
-    description: "陸上競技場や遊具のある町の公園。敷地内に沖縄陸軍病院南風原壕群がある"
+    description: "八重瀬岳の中腹にある公園。冬はカンヒザクラの名所",
+    checkedAt: "2026-12-14"
   },
   {
     name: "東村ふれあいヒルギ公園",
     city: "東村", area: "北部", size: "M",
     lat: 26.60431, lng: 128.14501,
     tags: ["マングローブ", "自然", "カヌー"],
-    description: "慶佐次川のマングローブ林に面した公園。カヌー体験の拠点"
+    description: "慶佐次川のマングローブ林に面した公園。カヌー体験の拠点",
+    officialUrl: "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/kikakukankoka/omiyagetokusanhin/1083.html",
+    checkedAt: "2026-12-14"
   },
   {
     name: "八重島公園",
     city: "沖縄市", area: "中部", size: "M",
     lat: 26.34468, lng: 127.80096,
     tags: ["遊具", "展望"],
-    description: "高台にある市の公園。大型の遊具があり家族連れに人気"
+    description: "高台にある市の公園。大型の遊具があり家族連れに人気",
+    officialUrl: "https://www.city.okinawa.okinawa.jp/about/131/3666",
+    checkedAt: "2026-12-14"
   },
 
   // ───────── 小 ─────────
@@ -266,35 +272,42 @@ window.PARKS = [
     city: "那覇市", area: "南部", size: "S",
     lat: 26.22129, lng: 127.67215,
     tags: ["ビーチ", "神社"],
-    description: "那覇市唯一の遊泳ビーチ「波の上ビーチ」に隣接する公園"
+    description: "那覇市唯一の遊泳ビーチ「波の上ビーチ」に隣接する公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "福州園",
     city: "那覇市", area: "南部", size: "S",
     lat: 26.21771, lng: 127.67603,
     tags: ["庭園", "有料"],
-    description: "中国・福州様式の庭園。池や楼閣があり、夜のライトアップも行われる"
+    description: "中国・福州様式の庭園。池や楼閣があり、夜のライトアップも行われる",
+    checkedAt: "2026-12-14"
   },
   {
     name: "希望ヶ丘公園",
     city: "那覇市", area: "南部", size: "S",
     lat: 26.21525, lng: 127.68952,
     tags: ["散策", "街なか"],
-    description: "国際通りのすぐそばにある小高い丘の公園。散策の休憩にちょうどいい"
+    description: "国際通りのすぐそばにある小高い丘の公園。散策の休憩にちょうどいい",
+    checkedAt: "2026-12-14"
   },
   {
     name: "松山公園",
     city: "那覇市", area: "南部", size: "S",
     lat: 26.21854, lng: 127.67742,
     tags: ["街なか", "遊具"],
-    description: "那覇市松山にある街なかの公園"
+    description: "那覇市松山にある街なかの公園",
+    officialUrl: "https://www.city.naha.okinawa.jp/shisetsu/sports/1007498/1002599.html",
+    checkedAt: "2026-12-14"
   },
   {
     name: "嘉数高台公園",
     city: "宜野湾市", area: "中部", size: "S",
     lat: 26.25868, lng: 127.73648,
     tags: ["展望", "史跡", "慰霊"],
-    description: "沖縄戦の激戦地となった高台の公園。展望台から普天間飛行場を見渡せる"
+    description: "沖縄戦の激戦地となった高台の公園。展望台から普天間飛行場を見渡せる",
+    officialUrl: "https://www.city.ginowan.lg.jp/sightseeing/tourist_attractions/7130.html",
+    checkedAt: "2026-12-14"
   },
   {
     name: "森の川公園",
@@ -308,14 +321,16 @@ window.PARKS = [
     city: "南城市", area: "南部", size: "S",
     lat: 26.16666, lng: 127.82992,
     tags: ["展望", "景勝地"],
-    description: "斎場御嶽の近くにある岬の公園。久高島を望む絶景スポット"
+    description: "斎場御嶽の近くにある岬の公園。久高島を望む絶景スポット",
+    checkedAt: "2026-12-14"
   },
   {
     name: "カママ嶺公園",
     city: "宮古島市", area: "宮古", size: "S",
     lat: 24.79741, lng: 125.27686,
     tags: ["展望", "遊具"],
-    description: "宮古島・平良の市街地を見渡せる高台の公園"
+    description: "宮古島・平良の市街地を見渡せる高台の公園",
+    checkedAt: "2026-12-14"
   },
 
   // ───────── 宜野湾市・中城村の児童公園（住所・名称は市村の公開情報ベース。位置情報は未記入） ─────────
