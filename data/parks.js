@@ -170,6 +170,14 @@ window.PARKS = [
     description: "陸上競技場や遊具のある町の公園。敷地内に沖縄陸軍病院南風原壕群がある",
     checkedAt: "2026-12-14"
   },
+  {
+    name: "カママ嶺公園",
+    city: "宮古島市", area: "宮古", size: "L",
+    lat: 24.79741, lng: 125.27686,
+    tags: ["展望", "遊具"],
+    description: "宮古島・平良の市街地を見渡せる高台の公園",
+    checkedAt: "2026-12-14"
+  },
 
   // ───────── 中 ─────────
   {
@@ -312,9 +320,11 @@ window.PARKS = [
   {
     name: "森の川公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真志喜1-24-1（森川公園内）",
+    lat: 26.27091, lng: 127.74163,
     tags: ["史跡", "伝説"],
     description: "羽衣伝説の舞台とされる泉「森の川（ムリヌカー）」がある小さな公園",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-14"
   },
   {
     name: "知念岬公園",
@@ -324,75 +334,97 @@ window.PARKS = [
     description: "斎場御嶽の近くにある岬の公園。久高島を望む絶景スポット",
     checkedAt: "2026-12-14"
   },
-  {
-    name: "カママ嶺公園",
-    city: "宮古島市", area: "宮古", size: "S",
-    lat: 24.79741, lng: 125.27686,
-    tags: ["展望", "遊具"],
-    description: "宮古島・平良の市街地を見渡せる高台の公園",
-    checkedAt: "2026-12-14"
-  },
 
-  // ───────── 宜野湾市・中城村の児童公園（住所・名称は市村の公開情報ベース。位置情報は未記入） ─────────
+  // ───────── 宜野湾市・中城村の児童公園（名称は市村の公開情報ベース。宜野湾市分の住所は市の都市公園一覧より） ─────────
   {
     name: "あらしろ児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市新城2-5-1",
+    lat: 26.28559, lng: 127.77196,
     tags: ["児童公園"],
-    description: "宜野湾市新城（あらしろ）にある児童公園"
+    description: "宜野湾市新城（あらしろ）にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ながつき児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市新城1-1-16",
+    lat: 26.28693, lng: 127.77480,
     tags: ["児童公園"],
-    description: "宜野湾市新城にある児童公園"
+    description: "宜野湾市新城にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "伊佐児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市伊佐3-12-2",
+    lat: 26.29385, lng: 127.75611,
     tags: ["児童公園"],
-    description: "宜野湾市伊佐にある児童公園"
+    description: "宜野湾市伊佐にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "きさらぎ児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市野嵩1-43",
+    lat: 26.28444, lng: 127.78178,
     tags: ["児童公園"],
-    description: "宜野湾市野嵩にある児童公園"
+    description: "宜野湾市野嵩にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "まつのおか公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市野嵩1-6-1",
+    lat: 26.27935, lng: 127.78146,
     tags: ["公園"],
-    description: "宜野湾市野嵩にある公園"
+    description: "宜野湾市野嵩にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ゆうひ児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市宇地泊598",
+    lat: 26.27071, lng: 127.72643,
     tags: ["児童公園"],
-    description: "宜野湾市宇地泊にある児童公園"
+    description: "宜野湾市宇地泊にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "がねこ児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市我如古4-15-40",
+    lat: 26.25419, lng: 127.75089,
     tags: ["児童公園"],
-    description: "宜野湾市我如古にある児童公園"
+    description: "宜野湾市我如古にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "まえはら児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真栄原1-15-18",
+    lat: 26.25734, lng: 127.74642,
     tags: ["児童公園"],
-    description: "宜野湾市真栄原にある児童公園"
+    description: "宜野湾市真栄原にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ひがし児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市野嵩4-23-17",
+    lat: 26.29045, lng: 127.78393,
     tags: ["児童公園"],
-    description: "宜野湾市野嵩にある児童公園"
+    description: "宜野湾市野嵩にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ゆうな児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真志喜3-23-1",
+    lat: 26.27617, lng: 127.73357,
     tags: ["児童公園"],
-    description: "宜野湾市にある児童公園"
+    description: "宜野湾市真志喜にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "北上原児童公園",
@@ -451,36 +483,42 @@ window.PARKS = [
   {
     name: "石橋原公園",
     city: "中城村", area: "中部", size: "S",
+    lat: 26.25387, lng: 127.77049,
     tags: ["公園"],
     description: "中城村南上原にある公園"
   },
   {
     name: "ゆらてぃく公園",
     city: "中城村", area: "中部", size: "S",
+    lat: 26.25142, lng: 127.77333,
     tags: ["公園"],
     description: "中城村南上原にある公園"
   },
   {
     name: "ちゅらばる公園",
     city: "中城村", area: "中部", size: "S",
+    lat: 26.25487, lng: 127.77601,
     tags: ["公園"],
     description: "中城村南上原にある公園"
   },
   {
     name: "竹口原公園",
     city: "中城村", area: "中部", size: "S",
+    lat: 26.24999, lng: 127.77080,
     tags: ["公園"],
     description: "中城村にある公園"
   },
   {
     name: "山内原公園",
     city: "中城村", area: "中部", size: "S",
+    lat: 26.25726, lng: 127.76956,
     tags: ["公園"],
     description: "中城村にある公園"
   },
   {
     name: "南上原糸蒲公園",
     city: "中城村", area: "中部", size: "S",
+    lat: 26.24655, lng: 127.77314,
     tags: ["公園"],
     description: "中城村南上原にある公園"
   },
@@ -503,164 +541,243 @@ window.PARKS = [
   {
     name: "ながた児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市長田3-27",
+    lat: 26.26106, lng: 127.76646,
     tags: ["児童公園"],
-    description: "宜野湾市長田にある児童公園"
+    description: "宜野湾市長田にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ガジュマル公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市宇地泊471",
+    lat: 26.26927, lng: 127.72858,
     tags: ["公園"],
-    description: "宜野湾市宇地泊にある公園"
+    description: "宜野湾市宇地泊にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "伊佐第二公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市伊佐2-21-2",
+    lat: 26.28673, lng: 127.75344,
     tags: ["公園"],
-    description: "宜野湾市伊佐にある公園"
+    description: "宜野湾市伊佐にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "あすなろ児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市野嵩1-12-1",
+    lat: 26.27989, lng: 127.77926,
     tags: ["児童公園"],
-    description: "宜野湾市野嵩にある児童公園"
+    description: "宜野湾市野嵩にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "森川公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真志喜1-24-1",
+    lat: 26.27091, lng: 127.74163,
     tags: ["公園"],
-    description: "宜野湾市真志喜にある公園"
+    description: "宜野湾市真志喜にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "いすのき児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真志喜2-4-1",
+    lat: 26.27258, lng: 127.73871,
     tags: ["児童公園"],
-    description: "宜野湾市真志喜にある児童公園"
+    description: "宜野湾市真志喜にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "シーサー児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市大山6-44-8",
+    lat: 26.27908, lng: 127.73841,
     tags: ["児童公園"],
-    description: "宜野湾市大山にある児童公園"
+    description: "宜野湾市大山にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ましき児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真志喜3-12-1",
+    lat: 26.27378, lng: 127.73582,
     tags: ["児童公園"],
-    description: "宜野湾市真志喜にある児童公園"
+    description: "宜野湾市真志喜にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "わかたけ児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真志喜2-10-1",
+    lat: 26.27475, lng: 127.73831,
     tags: ["児童公園"],
-    description: "宜野湾市真志喜にある児童公園"
+    description: "宜野湾市真志喜にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "あだん児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市大山6-26-1",
+    lat: 26.27724, lng: 127.73862,
     tags: ["児童公園"],
-    description: "宜野湾市大山にある児童公園"
+    description: "宜野湾市大山にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "うえはら児童公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市上原1-22-8",
+    lat: 26.27726, lng: 127.77461,
     tags: ["児童公園"],
-    description: "宜野湾市上原にある児童公園"
+    description: "宜野湾市上原にある児童公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "佐真下公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真栄原3-38",
+    lat: 26.26402, lng: 127.74787,
     tags: ["公園"],
-    description: "宜野湾市真栄原にある公園"
+    description: "宜野湾市真栄原にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "あかみち公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市赤道1-5-14",
+    lat: 26.27179, lng: 127.77012,
     tags: ["公園"],
-    description: "宜野湾市赤道にある公園"
+    description: "宜野湾市赤道にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ふてんま公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市普天間1-22-22",
+    lat: 26.29276, lng: 127.77947,
     tags: ["公園"],
-    description: "宜野湾市普天間にある公園"
+    description: "宜野湾市普天間にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "まつぼっくり公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市愛知2-5",
+    lat: 26.26852, lng: 127.76961,
     tags: ["公園"],
-    description: "宜野湾市愛知にある公園"
+    description: "宜野湾市愛知にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "のだけ公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市野嵩3-15-45",
+    lat: 26.28812, lng: 127.78335,
     tags: ["公園"],
-    description: "宜野湾市野嵩にある公園"
+    description: "宜野湾市野嵩にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "おおぶき公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真栄原3-24-8",
+    lat: 26.26350, lng: 127.74527,
     tags: ["公園"],
-    description: "宜野湾市真栄原にある公園"
+    description: "宜野湾市真栄原にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ぐんばる公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真栄原3-11-1",
+    lat: 26.26344, lng: 127.74339,
     tags: ["公園"],
-    description: "宜野湾市真栄原にある公園"
+    description: "宜野湾市真栄原にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ちゅんなー公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市喜友名1-29-1",
+    lat: 26.28689, lng: 127.76409,
     tags: ["公園"],
-    description: "宜野湾市喜友名にある公園"
+    description: "宜野湾市喜友名にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "しまし公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市志真志3-16-3",
+    lat: 26.25611, lng: 127.76111,
     tags: ["公園"],
-    description: "宜野湾市志真志にある公園"
+    description: "宜野湾市志真志にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "比屋良川公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市嘉数4-824-1",
+    lat: 26.25906, lng: 127.73873,
     tags: ["公園"],
-    description: "宜野湾市嘉数にある公園"
+    description: "宜野湾市嘉数にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "かたばる公園",
     city: "宜野湾市", area: "中部", size: "S",
+    lat: 26.27408, lng: 127.73086,
     tags: ["公園"],
-    description: "宜野湾市宇地泊にある公園"
+    description: "宜野湾市宇地泊にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "青空公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市嘉数4-617-2",
     tags: ["公園"],
-    description: "宜野湾市嘉数にある公園"
+    description: "宜野湾市嘉数にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "上大謝名さくら公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市大謝名2-26",
+    lat: 26.26425, lng: 127.74143,
     tags: ["桜", "公園"],
-    description: "宜野湾市大謝名にある公園"
+    description: "宜野湾市大謝名にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "ひゃーらばる公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市我如古387",
+    lat: 26.26023, lng: 127.74783,
     tags: ["公園"],
-    description: "宜野湾市我如古にある公園"
+    description: "宜野湾市我如古にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "しちゃばる公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市宇地泊1-13-7",
+    lat: 26.27137, lng: 127.73401,
     tags: ["公園"],
-    description: "宜野湾市宇地泊にある公園"
+    description: "宜野湾市宇地泊にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "てぃーちがー公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市真志喜5-4-1",
+    lat: 26.27032, lng: 127.73637,
     tags: ["公園"],
-    description: "宜野湾市真志喜にある公園"
+    description: "宜野湾市真志喜にある公園",
+    checkedAt: "2026-12-14"
   },
   {
     name: "志真志住宅公園",
