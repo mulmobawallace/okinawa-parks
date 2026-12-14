@@ -318,15 +318,6 @@ window.PARKS = [
     checkedAt: "2026-12-14"
   },
   {
-    name: "森の川公園",
-    city: "宜野湾市", area: "中部", size: "S",
-    address: "宜野湾市真志喜1-24-1（森川公園内）",
-    lat: 26.27091, lng: 127.74163,
-    tags: ["史跡", "伝説"],
-    description: "羽衣伝説の舞台とされる泉「森の川（ムリヌカー）」がある小さな公園",
-    checkedAt: "2026-12-14"
-  },
-  {
     name: "知念岬公園",
     city: "南城市", area: "南部", size: "S",
     lat: 26.16666, lng: 127.82992,
@@ -579,8 +570,9 @@ window.PARKS = [
     city: "宜野湾市", area: "中部", size: "S",
     address: "宜野湾市真志喜1-24-1",
     lat: 26.27091, lng: 127.74163,
-    tags: ["公園"],
-    description: "宜野湾市真志喜にある公園",
+    tags: ["史跡", "伝説"],
+    description: "羽衣伝説の舞台とされる泉「森の川（ムリヌカー）」（県指定名勝）がある公園。隣に宜野湾市立博物館がある",
+    officialUrl: "https://www.city.ginowan.lg.jp/sightseeing/tourist_attractions/7035.html",
     checkedAt: "2026-12-14"
   },
   {
