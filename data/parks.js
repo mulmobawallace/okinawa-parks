@@ -30,9 +30,9 @@ window.PARKS = [
     lat: 26.68970, lng: 127.87668,
     tags: ["水族館", "ビーチ", "植物園", "子ども向け"],
     description: "沖縄美ら海水族館を中心に、熱帯ドリームセンターやエメラルドビーチがある国営公園",
-    notice: "2026年7月1日から試行として、毎週水曜日（休日の場合は直後の平日）が部分開園日となり、開園時間も変更されています。",
+    notice: "2026年7月1日から試行として、毎週水曜日（休日の場合は直後の平日）が部分開園日となり、開園時間も変更されています。2026年12月〜2028年春は、飲食施設の建設工事のため工事区域に立ち入れません。",
     officialUrl: "https://oki-park.jp/kaiyohaku/",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-23"
   },
   {
     name: "首里城公園（国営沖縄記念公園）",
@@ -40,9 +40,9 @@ window.PARKS = [
     lat: 26.21755, lng: 127.71705,
     tags: ["史跡", "世界遺産"],
     description: "琉球王国の王城・首里城を中心とした公園。周辺に守礼門や園比屋武御嶽石門などの史跡が点在",
-    notice: "2026年11月23日から正殿内部の一般公開が始まり、有料区域の入場料が改定されました（大人400円→1,000円）。正殿内の観覧には日時指定の予約が必要です。",
+    notice: "2026年11月23日から正殿内部を一般公開しています（有料区域は大人1,000円、正殿内の観覧は日時指定の予約が必要）。2027年1月4日〜3月5日（予定）は、舗装工事のため北城郭から継世門へ向かう園路が通行止めになります。",
     officialUrl: "https://oki-park.jp/shurijo/",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-23"
   },
   {
     name: "沖縄県総合運動公園",
@@ -51,7 +51,7 @@ window.PARKS = [
     tags: ["スポーツ", "ビーチ", "キャンプ", "遊具"],
     description: "陸上競技場や体育館、オートキャンプ場、海辺のエリアまでそろう県営の大規模公園",
     officialUrl: "https://okinawa-kenso.com/",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-23"
   },
   {
     name: "平和祈念公園",
@@ -61,7 +61,7 @@ window.PARKS = [
     description: "沖縄戦終焉の地・摩文仁の丘に広がる県営公園。平和の礎や沖縄県平和祈念資料館がある",
     notice: "2026年10月から、倒木による事故防止のため、摩文仁の丘の黎明の塔から健児の塔へ下る通路が進入禁止になっています（再開時期は未定）。",
     officialUrl: "https://heiwa-irei-okinawa.jp/",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-23"
   },
   {
     name: "中城公園",
@@ -70,7 +70,8 @@ window.PARKS = [
     tags: ["史跡", "遊具", "展望"],
     description: "世界遺産・中城城跡に隣接する県営公園。高台から太平洋と東シナ海の両方を望める",
     officialUrl: "https://www.nakagusukupark-osi.jp/",
-    checkedAt: "2026-11-30"
+    notice: "南遊具広場の「大雲トランポリン」にある滑り台が、劣化のため使用禁止になっています（2026年12月23日確認、再開時期は未定）。",
+    checkedAt: "2026-12-23"
   },
   {
     name: "奥武山公園",
@@ -78,9 +79,8 @@ window.PARKS = [
     lat: 26.20296, lng: 127.67518,
     tags: ["スポーツ", "遊具"],
     description: "那覇市中心部近くの県営運動公園。野球場や武道館、プールなどのスポーツ施設が集まる",
-    notice: "2026年12月9日〜11日（予定）は、地面の整備作業のため遊具広場（あおぞらパーク、ナンジャムイとりで）の一部遊具が利用できません。",
     officialUrl: "https://www.ounoyama.jp/",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-23"
   },
   {
     name: "浦添大公園",
@@ -89,7 +89,7 @@ window.PARKS = [
     tags: ["史跡", "遊具", "ローラー滑り台"],
     description: "浦添グスク跡や浦添ようどれを含む県営公園。長いローラー滑り台が子どもに人気",
     officialUrl: "https://www.urasoedaipark-osi.jp/",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-23"
   },
   {
     name: "沖縄こどもの国",
@@ -99,7 +99,7 @@ window.PARKS = [
     description: "動物園と子ども向けの体験施設がひとつになった公園。家族連れの定番スポット",
     notice: "年末イベントのため、2026年12月19日〜31日は開園時間と料金が変わります（19〜30日は13時開園・大人2,800円）。正面ゲートのエスカレーターは更新工事のため2027年度中まで利用できない予定です。",
     officialUrl: "https://www.okzm.jp/",
-    checkedAt: "2026-11-30"
+    checkedAt: "2026-12-23"
   },
   {
     name: "豊崎海浜公園（豊崎美らSUNビーチ）",
@@ -420,104 +420,161 @@ window.PARKS = [
   {
     name: "北上原児童公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字北上原300番地4",
+    lat: 26.26929, lng: 127.77674,
     tags: ["児童公園", "遊具", "トイレ"],
-    description: "中城村北上原にある児童公園。滑り台などの遊具とトイレがある"
+    description: "中城村北上原にある児童公園。滑り台などの遊具とトイレがある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/151",
+    checkedAt: "2026-12-23"
   },
   {
     name: "泊児童公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字泊388番地",
     tags: ["児童公園", "遊具"],
-    description: "中城村泊にある児童公園。遊具・ベンチ・水飲み場があり、公民館が隣接"
+    description: "中城村泊にある児童公園。遊具・ベンチ・水飲み場があり、公民館が隣接",
+    notice: "2025年11〜12月の村の点検で複合遊具が危険と判定され、使用禁止の措置がとられています（再開時期は未確認）。",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/150",
+    checkedAt: "2026-12-23"
   },
   {
     name: "添石児童公園",
     city: "中城村", area: "中部", size: "S",
-    tags: ["児童公園"],
-    description: "中城村添石にある児童公園"
+    address: "中城村字添石122番地",
+    tags: ["児童公園", "遊具", "砂場"],
+    description: "中城村添石にある児童公園。遊具や砂場、ベンチがある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/153",
+    checkedAt: "2026-12-23"
   },
   {
     name: "津覇児童公園",
     city: "中城村", area: "中部", size: "S",
-    tags: ["児童公園"],
-    description: "中城村津覇にある児童公園"
+    address: "中城村字津覇517番地",
+    lat: 26.24691, lng: 127.78412,
+    tags: ["児童公園", "遊具"],
+    description: "中城村津覇にある児童公園。遊具とテーブル、椅子がある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/155",
+    checkedAt: "2026-12-23"
   },
   {
     name: "北浜児童公園",
     city: "中城村", area: "中部", size: "S",
-    tags: ["児童公園"],
-    description: "中城村北浜にある児童公園"
+    address: "中城村字北浜98番地1",
+    lat: 26.24005, lng: 127.78838,
+    tags: ["児童公園", "遊具", "砂場"],
+    description: "中城村北浜にある児童公園。遊具や砂場、ベンチがある",
+    notice: "2025年11〜12月の村の点検で複合遊具が危険と判定され、使用禁止の措置がとられています（再開時期は未確認）。",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/154",
+    checkedAt: "2026-12-23"
   },
   {
     name: "さくら公園",
     city: "中城村", area: "中部", size: "S",
-    tags: ["公園"],
-    description: "中城村登又にある公園"
+    address: "中城村字登又89番地",
+    tags: ["公園", "遊具", "砂場"],
+    description: "中城村登又にある公園。ブランコなどの遊具や砂場、水飲み場がある",
+    notice: "2025年11〜12月の村の点検で複合遊具が危険と判定され、使用禁止の措置がとられています（再開時期は未確認）。",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/157",
+    checkedAt: "2026-12-23"
   },
   {
     name: "児童公園1号",
     city: "中城村", area: "中部", size: "S",
-    tags: ["児童公園"],
-    description: "中城村久場にある児童公園"
+    address: "中城村字久場25番地",
+    lat: 26.28143, lng: 127.81393,
+    tags: ["児童公園", "遊具"],
+    description: "中城村久場にある児童公園。遊具とベンチ、テーブルがある",
+    notice: "2025年11〜12月の村の点検で複合遊具とシーソーが危険と判定され、使用禁止の措置がとられています（再開時期は未確認）。",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/159",
+    checkedAt: "2026-12-23"
   },
   {
     name: "児童公園2号",
     city: "中城村", area: "中部", size: "S",
-    tags: ["児童公園"],
-    description: "中城村久場にある児童公園"
+    address: "中城村字久場7-13",
+    tags: ["児童公園", "遊具"],
+    description: "中城村久場にある児童公園。遊具とベンチがある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/158",
+    checkedAt: "2026-12-23"
   },
   {
     name: "和宇慶児童公園",
     city: "中城村", area: "中部", size: "S",
-    tags: ["児童公園"],
-    description: "中城村和宇慶にある児童公園"
+    address: "中城村字和宇慶781番地59",
+    tags: ["児童公園", "遊具", "広場"],
+    description: "中城村和宇慶にある児童公園。遊具と広場があり、公民館が隣接",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/148",
+    checkedAt: "2026-12-23"
   },
   {
     name: "石橋原公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原67番地",
     lat: 26.25387, lng: 127.77049,
-    tags: ["公園"],
-    description: "中城村南上原にある公園"
+    tags: ["公園", "遊具"],
+    description: "中城村南上原にある公園。遊具とベンチ、水飲み場がある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/145",
+    checkedAt: "2026-12-23"
   },
   {
     name: "ゆらてぃく公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原754番地6",
     lat: 26.25142, lng: 127.77333,
     tags: ["公園"],
-    description: "中城村南上原にある公園"
+    description: "中城村南上原にある公園。ベンチと水飲み場があり、公民館が隣接",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/147",
+    checkedAt: "2026-12-23"
   },
   {
     name: "ちゅらばる公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原193番地",
     lat: 26.25487, lng: 127.77601,
-    tags: ["公園"],
-    description: "中城村南上原にある公園"
+    tags: ["公園", "遊具"],
+    description: "中城村南上原にある公園。遊具とベンチ、水飲み場がある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/146",
+    checkedAt: "2026-12-23"
   },
   {
     name: "竹口原公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原465番地",
     lat: 26.24999, lng: 127.77080,
-    tags: ["公園"],
-    description: "中城村にある公園"
+    tags: ["公園", "遊具", "広場"],
+    description: "中城村南上原にある公園。遊具と広場、休憩スペースがある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/144",
+    checkedAt: "2026-12-23"
   },
   {
     name: "山内原公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原336-1",
     lat: 26.25726, lng: 127.76956,
-    tags: ["公園"],
-    description: "中城村にある公園"
+    tags: ["公園", "遊具"],
+    description: "中城村南上原にある公園。遊具と水飲み場がある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/143",
+    checkedAt: "2026-12-23"
   },
   {
     name: "南上原糸蒲公園",
     city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原854番地1",
     lat: 26.24655, lng: 127.77314,
-    tags: ["公園"],
-    description: "中城村南上原にある公園"
+    tags: ["公園", "遊具", "トイレ", "駐車場"],
+    description: "中城村南上原にある公園。遊具とトイレ、駐車場、休憩スペースがある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/142",
+    checkedAt: "2026-12-23"
   },
   {
     name: "伊舎堂のかりゆし公園",
     city: "中城村", area: "中部", size: "S",
-    tags: ["公園"],
-    description: "中城村伊舎堂にある公園"
+    address: "中城村字伊舎堂284番地66",
+    tags: ["公園", "遊具"],
+    description: "中城村伊舎堂にある公園",
+    notice: "2025年11〜12月の村の点検でコーヒーカップ型の遊具が危険と判定され、使用禁止の措置がとられています（再開時期は未確認）。",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/141",
+    checkedAt: "2026-12-23"
   },
 
   // ───────── 宜野湾市の都市公園一覧（市の公式ページ掲載分。規模・面積は未確認のため小としています） ─────────
@@ -527,7 +584,9 @@ window.PARKS = [
     address: "宜野湾市宜野湾1-14-24",
     lat: 26.26720, lng: 127.76311,
     tags: ["スポーツ", "遊具", "スケートボード"],
-    description: "テニスコートやスケートボード場、コンビネーション遊具がある市民の公園"
+    description: "テニスコートやスケートボード場、コンビネーション遊具がある市民の公園",
+    officialUrl: "https://www.city.ginowan.lg.jp/soshiki/kensetsu/4/kouen/1_1/1/1223.html",
+    checkedAt: "2026-12-23"
   },
   {
     name: "ながた児童公園",
@@ -722,10 +781,11 @@ window.PARKS = [
   {
     name: "かたばる公園",
     city: "宜野湾市", area: "中部", size: "S",
+    address: "宜野湾市宇地泊潟原751-11",
     lat: 26.27408, lng: 127.73086,
     tags: ["公園"],
     description: "宜野湾市宇地泊にある公園",
-    checkedAt: "2026-12-14"
+    checkedAt: "2026-12-23"
   },
   {
     name: "青空公園",
@@ -778,5 +838,30 @@ window.PARKS = [
     lat: 26.25848, lng: 127.76448,
     tags: ["遊具", "砂場"],
     description: "宜野湾市志真志にある公園。シーソーと砂場がある"
+  },
+  {
+    name: "赤森原公園",
+    city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原994番地1",
+    tags: ["公園", "遊具", "健康器具"],
+    description: "中城村南上原にある公園。複合遊具と健康器具、あずまや、ベンチがある",
+    checkedAt: "2026-12-23"
+  },
+  {
+    name: "南坂田原公園",
+    city: "中城村", area: "中部", size: "S",
+    address: "中城村字南上原1133番地1",
+    tags: ["公園", "健康器具"],
+    description: "中城村南上原にある公園。健康器具とあずまや、ベンチがある",
+    checkedAt: "2026-12-23"
+  },
+  {
+    name: "新垣農村公園",
+    city: "中城村", area: "中部", size: "S",
+    address: "中城村字新垣146番地",
+    tags: ["公園", "遊具", "トイレ"],
+    description: "中城村新垣にある公園。遊具とトイレ、ベンチがある",
+    officialUrl: "https://www.sukusuku-nakagusuku.jp/nurseries/view/135",
+    checkedAt: "2026-12-23"
   }
 ];
