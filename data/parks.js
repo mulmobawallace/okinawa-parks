@@ -104,63 +104,76 @@ window.PARKS = [
   {
     name: "豊崎海浜公園（豊崎美らSUNビーチ）",
     city: "豊見城市", area: "南部", size: "L",
+    address: "豊見城市字豊崎5-1",
     lat: 26.15697, lng: 127.64780,
     tags: ["ビーチ", "BBQ"],
     description: "那覇空港から近い人工ビーチを中心とした海浜公園。BBQや海水浴が楽しめる",
-    checkedAt: "2026-11-30"
+    notice: "BBQエリアは、2026年12月28日〜2027年1月8日は年末年始のため休業です（公園内は年中無休）。",
+    officialUrl: "https://www.city.tomigusuku.lg.jp/soshiki/5/1023/gyomuannai/4/431.html",
+    checkedAt: "2026-12-30"
   },
   {
     name: "豊見城総合公園",
     city: "豊見城市", area: "南部", size: "L",
+    address: "豊見城市字平良468-3",
     lat: 26.17385, lng: 127.69156,
     tags: ["スポーツ", "遊具"],
     description: "陸上競技場や大型遊具のある市の総合公園",
-    checkedAt: "2026-11-30"
+    officialUrl: "https://www.city.tomigusuku.lg.jp/soshiki/5/1023/gyomuannai/4/402.html",
+    checkedAt: "2026-12-30"
   },
   {
     name: "21世紀の森公園",
     city: "名護市", area: "北部", size: "L",
+    address: "名護市宮里2丁目1番",
     lat: 26.59154, lng: 127.97097,
     tags: ["スポーツ", "ビーチ"],
     description: "名護湾に面した運動公園。プロ野球キャンプ地として知られる球場がある",
-    notice: "2026年4月、園内に飲食店やマリンレジャー施設が入る複合施設「あけみおてらす」が開業しました。",
-    checkedAt: "2026-11-30"
+    notice: "園内の複合施設「あけみおてらす」が、2026年4月の海側エリアに続いて12月15日に「森の棟」も開業し、全エリアがオープンしました。",
+    officialUrl: "https://www.city.nago.okinawa.jp/articles/2023090500050/",
+    checkedAt: "2026-12-30"
   },
   {
     name: "バンナ公園",
     city: "石垣市", area: "八重山", size: "L",
+    address: "石垣市登野城",
     lat: 24.37847, lng: 124.16629,
     tags: ["展望", "自然", "遊具"],
     description: "バンナ岳一帯に広がる県営の森林公園。展望台から石垣の街と海を一望できる",
     officialUrl: "https://www.pref.okinawa.jp/machizukuri/park/1012790/1012791.html",
-    checkedAt: "2026-12-07"
+    checkedAt: "2026-12-30"
   },
   {
     name: "末吉公園",
     city: "那覇市", area: "南部", size: "L",
+    address: "那覇市首里末吉町1-3-1",
     lat: 26.22930, lng: 127.71512,
     tags: ["自然", "散策"],
     description: "那覇市内とは思えないほど緑が深い公園。遊歩道や沢沿いの散策が楽しめる",
+    notice: "園内の駐車場2か所は有料です（最初の60分無料、以降60分100円、24時間最大600円。2026年9月時点）。",
     officialUrl: "https://www.city.naha.okinawa.jp/shisetsu/sports/1007498/1004874.html",
-    checkedAt: "2026-12-07"
+    checkedAt: "2026-12-30"
   },
   {
     name: "北谷公園",
     city: "北谷町", area: "中部", size: "L",
+    address: "北谷町字美浜2番地",
     lat: 26.31146, lng: 127.75758,
     tags: ["スポーツ", "ビーチ"],
     description: "美浜アメリカンビレッジ近くの運動公園。サンセットビーチにも近い",
+    notice: "陸上競技場などの有料施設は、2026年12月28日〜2027年1月4日は年末年始のため休場です。",
     officialUrl: "https://www.chatan.jp/shisetsu/koen_yoka/chatankoen.html",
-    checkedAt: "2026-12-07"
+    checkedAt: "2026-12-30"
   },
   {
     name: "名護中央公園",
     city: "名護市", area: "北部", size: "L",
+    address: "名護市名護",
     lat: 26.58949, lng: 127.99658,
     tags: ["桜", "史跡", "展望"],
     description: "名護城跡がある高台の公園。1月下旬ごろの名護さくら祭りで知られる",
     officialUrl: "https://www.pref.okinawa.jp/machizukuri/park/1012804.html",
-    checkedAt: "2026-12-07"
+    checkedAt: "2026-12-30"
   },
   {
     name: "黄金森公園",
@@ -178,40 +191,49 @@ window.PARKS = [
     description: "宮古島・平良の市街地を見渡せる高台の公園",
     checkedAt: "2026-12-14"
   },
-
-  // ───────── 中 ─────────
   {
     name: "宜野湾海浜公園",
-    city: "宜野湾市", area: "中部", size: "M",
+    city: "宜野湾市", area: "中部", size: "L",
+    address: "宜野湾市真志喜4-2-1",
     lat: 26.28087, lng: 127.73555,
     tags: ["ビーチ", "BBQ", "スポーツ"],
     description: "トロピカルビーチと野球場・体育館などがある海辺の公園",
-    checkedAt: "2026-12-07"
-  },
-  {
-    name: "安良波公園",
-    city: "北谷町", area: "中部", size: "M",
-    lat: 26.30559, lng: 127.75838,
-    tags: ["ビーチ", "BBQ"],
-    description: "アラハビーチに隣接した海辺の公園。夕日の名所",
-    checkedAt: "2026-12-07"
+    notice: "屋外劇場の建て替えが2026年7月31日に完了し、収容約8千人の「AECオープンエアーシアターぎのわん」になりました。",
+    officialUrl: "https://www.city.ginowan.lg.jp/sightseeing/tourist_attractions/7031.html",
+    checkedAt: "2026-12-30"
   },
   {
     name: "漫湖公園",
-    city: "那覇市", area: "南部", size: "M",
+    city: "那覇市", area: "南部", size: "L",
+    address: "那覇市古波蔵3-23-1",
     lat: 26.19802, lng: 127.68557,
     tags: ["散策", "スポーツ", "自然"],
     description: "干潟・漫湖のほとりにある公園。ジョギングや散歩をする人が多い",
-    checkedAt: "2026-12-07"
+    officialUrl: "https://www.city.naha.okinawa.jp/shisetsu/sports/1007498/1002593.html",
+    checkedAt: "2026-12-30"
   },
   {
     name: "新都心公園",
-    city: "那覇市", area: "南部", size: "M",
+    city: "那覇市", area: "南部", size: "L",
+    address: "那覇市おもろまち3-2",
     lat: 26.22898, lng: 127.69607,
     tags: ["広場", "遊具"],
     description: "那覇新都心の中心にある広々とした芝生の公園。イベント会場としても使われる",
     notice: "2026年4月、園内にカフェ（コナズ珈琲）と屋根付きの「大屋根ひろば」がオープンしました。",
-    checkedAt: "2026-12-07"
+    officialUrl: "https://www.city.naha.okinawa.jp/shisetsu/sports/1007498/1002596.html",
+    checkedAt: "2026-12-30"
+  },
+
+  // ───────── 中 ─────────
+  {
+    name: "安良波公園",
+    city: "北谷町", area: "中部", size: "M",
+    address: "北谷町北谷2-21",
+    lat: 26.30559, lng: 127.75838,
+    tags: ["ビーチ", "BBQ"],
+    description: "アラハビーチに隣接した海辺の公園。夕日の名所",
+    officialUrl: "https://ccdc.jp/facility/free-park-facilities/neighbors-parks/araha-park/",
+    checkedAt: "2026-12-30"
   },
   {
     name: "与儀公園",
@@ -221,7 +243,7 @@ window.PARKS = [
     description: "那覇市民になじみ深い公園。冬にはカンヒザクラが咲き、展示されたSL（蒸気機関車）も見どころ",
     notice: "2026年12月現在、再整備の第1工区の工事が始まっており、園路の一部が通行止めになっています（第1工区は2027年度までの予定。公園は利用できます）。",
     officialUrl: "https://www.city.naha.okinawa.jp/kurasitetuduki/matidukuri/1002572/1008460.html",
-    checkedAt: "2026-12-07"
+    checkedAt: "2026-12-30"
   },
   {
     name: "残波岬公園",
@@ -272,6 +294,37 @@ window.PARKS = [
     description: "高台にある市の公園。大型の遊具があり家族連れに人気",
     officialUrl: "https://www.city.okinawa.okinawa.jp/about/131/3666",
     checkedAt: "2026-12-14"
+  },
+  {
+    name: "海軍壕公園",
+    city: "豊見城市", area: "南部", size: "M",
+    address: "豊見城市字豊見城236番地",
+    lat: 26.18606, lng: 127.67631,
+    tags: ["史跡", "遊具", "展望"],
+    description: "豊見城の丘にある県営の戦跡公園。旧海軍司令部壕（有料）があり、遊具広場や多目的広場もある",
+    notice: "2027年1月1日から、旧海軍司令部壕の参観料が大人800円・小人400円に改定されます（2026年12月31日までは大人600円・小人300円）。",
+    officialUrl: "https://kaigungou.ocvb.or.jp/park/",
+    checkedAt: "2026-12-30"
+  },
+  {
+    name: "桃原公園",
+    city: "北谷町", area: "中部", size: "M",
+    address: "北谷町字吉原554番地1",
+    lat: 26.32236, lng: 127.77730,
+    tags: ["遊具", "展望"],
+    description: "起伏のある地形を生かした公園。ローラーすべり台やアスレチック遊具があり、展望台から四方の景色を見渡せる",
+    officialUrl: "https://www.chatan.jp/shisetsu/koen_yoka/tobarukoen.html",
+    checkedAt: "2026-12-30"
+  },
+  {
+    name: "桑江公園",
+    city: "北谷町", area: "中部", size: "M",
+    address: "北谷町字桑江440番地",
+    lat: 26.32328, lng: 127.76890,
+    tags: ["遊具", "展望", "水辺"],
+    description: "亜熱帯の植物が多く植えられた静かな公園。流水池や展望台、すべり台、砂場がある",
+    officialUrl: "https://www.chatan.jp/shisetsu/koen_yoka/kuwaekoen.html",
+    checkedAt: "2026-12-30"
   },
 
   // ───────── 小 ─────────
@@ -843,6 +896,7 @@ window.PARKS = [
     name: "赤森原公園",
     city: "中城村", area: "中部", size: "S",
     address: "中城村字南上原994番地1",
+    lat: 26.24575, lng: 127.76797,
     tags: ["公園", "遊具", "健康器具"],
     description: "中城村南上原にある公園。複合遊具と健康器具、あずまや、ベンチがある",
     checkedAt: "2026-12-23"
